@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شركة الفرسان لنقل العفش - الرياض</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap');
+
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C96B;
+    --dark: #0D1117;
+    --dark-card: #161C24;
+    --dark-border: #1E2733;
+    --text-main: #F0EDE6;
+    --text-muted: #8A9BB0;
+    --accent-green: #22C55E;
+    --accent-blue: #25D366;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--dark);
+    color: var(--text-main);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem 1.5rem;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(201,168,76,0.12) 0%, transparent 70%),
+      linear-gradient(180deg, #0D1117 0%, #111820 100%);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '🚚';
+    position: absolute;
+    font-size: 28rem;
+    opacity: 0.03;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .badge {
+    display: inline-block;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.4);
+    color: var(--gold-light);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 0.4rem 1.2rem;
+    border-radius: 100px;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.2rem, 6vw, 4rem);
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #E8C96B 0%, #C9A84C 50%, #fff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero .truck-icon {
+    font-size: clamp(2rem, 5vw, 3rem);
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  .hero .tagline {
+    font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+    color: var(--text-muted);
+    max-width: 520px;
+    margin: 0 auto 2.5rem;
+    font-weight: 500;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .btn-call {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: linear-gradient(135deg, var(--gold), #a87a2a);
+    color: #fff;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 800;
+    padding: 0.85rem 2rem;
+    border-radius: 12px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 24px rgba(201,168,76,0.3);
+  }
+  .btn-call:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(201,168,76,0.45); }
+
+  .btn-whatsapp {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: linear-gradient(135deg, #25D366, #128C3E);
+    color: #fff;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 800;
+    padding: 0.85rem 2rem;
+    border-radius: 12px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 24px rgba(37,211,102,0.25);
+  }
+  .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(37,211,102,0.4); }
+
+  .btn-icon { font-size: 1.3rem; }
+
+  /* ===== TRUCK IMAGE SECTION ===== */
+  .truck-section {
+    padding: 3rem 1.5rem 1rem;
+    text-align: center;
+    background: linear-gradient(180deg, #111820 0%, var(--dark-card) 100%);
+  }
+
+  .truck-section img {
+    max-width: 700px;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 8px 48px rgba(201,168,76,0.18), 0 2px 12px rgba(0,0,0,0.6);
+    border: 1px solid rgba(201,168,76,0.2);
+  }
+
+  /* ===== SECTION WRAPPER ===== */
+  .section {
+    padding: 4rem 1.5rem;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .section-title {
+    font-size: clamp(1.5rem, 3.5vw, 2rem);
+    font-weight: 900;
+    color: var(--gold-light);
+    margin-bottom: 0.4rem;
+  }
+
+  .section-line {
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+    border-radius: 2px;
+    margin-bottom: 2rem;
+  }
+
+  /* ===== SERVICES ===== */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.2rem;
+  }
+
+  .service-card {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: 16px;
+    padding: 1.4rem 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .service-card:hover {
+    border-color: rgba(201,168,76,0.4);
+    transform: translateY(-3px);
+  }
+
+  .service-icon {
+    font-size: 1.8rem;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  .service-text {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-main);
+    line-height: 1.6;
+  }
+
+  /* ===== PACKAGES TABLE ===== */
+  .packages-wrapper {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: 20px;
+    overflow: hidden;
+  }
+
+  .pkg-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .pkg-table thead tr {
+    background: linear-gradient(135deg, rgba(201,168,76,0.2), rgba(201,168,76,0.08));
+  }
+
+  .pkg-table th {
+    padding: 1rem 1.4rem;
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--gold-light);
+    text-align: right;
+    border-bottom: 1px solid var(--dark-border);
+  }
+
+  .pkg-table td {
+    padding: 1rem 1.4rem;
+    font-size: 0.97rem;
+    color: var(--text-main);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    vertical-align: middle;
+  }
+
+  .pkg-table tbody tr:last-child td { border-bottom: none; }
+
+  .pkg-table tbody tr:hover { background: rgba(255,255,255,0.02); }
+
+  .pkg-name {
+    font-weight: 800;
+    font-size: 1rem;
+  }
+
+  .pkg-eco { color: #60A5FA; }
+  .pkg-premium { color: var(--gold-light); }
+  .pkg-vip { color: #C084FC; }
+
+  .pkg-price {
+    font-weight: 900;
+    font-size: 1.05rem;
+    white-space: nowrap;
+  }
+
+  .pkg-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.15rem 0.5rem;
+    border-radius: 100px;
+    margin-right: 0.4rem;
+    vertical-align: middle;
+  }
+  .badge-eco { background: rgba(96,165,250,0.15); color: #60A5FA; border: 1px solid rgba(96,165,250,0.3); }
+  .badge-prem { background: rgba(201,168,76,0.15); color: var(--gold-light); border: 1px solid rgba(201,168,76,0.3); }
+  .badge-vip { background: rgba(192,132,252,0.15); color: #C084FC; border: 1px solid rgba(192,132,252,0.3); }
+
+  /* ===== FEATURES ===== */
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+
+  .feature-card {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: 14px;
+    padding: 1.3rem 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    transition: border-color 0.2s;
+  }
+  .feature-card:hover { border-color: rgba(201,168,76,0.35); }
+
+  .feature-diamond {
+    width: 10px;
+    height: 10px;
+    background: var(--gold);
+    border-radius: 2px;
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+
+  .feature-text {
+    font-size: 0.97rem;
+    font-weight: 500;
+    color: var(--text-main);
+  }
+
+  /* ===== CTA BOTTOM ===== */
+  .cta-section {
+    background: linear-gradient(135deg, rgba(201,168,76,0.1), rgba(201,168,76,0.03));
+    border-top: 1px solid rgba(201,168,76,0.2);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+    padding: 4rem 1.5rem;
+    text-align: center;
+  }
+
+  .cta-section h2 {
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+  }
+
+  .cta-phone {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    font-weight: 900;
+    color: var(--gold-light);
+    letter-spacing: 0.04em;
+    display: block;
+    margin: 0.8rem 0 0.4rem;
+    direction: ltr;
+  }
+
+  .cta-available {
+    color: var(--text-muted);
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #0A0E14;
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--dark-border);
+  }
+
+  /* ===== SIDE FLOATING BUTTONS ===== */
+  .side-btns {
+    position: fixed;
+    left: 1.2rem;
+    bottom: 1.5rem;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .side-btn {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7rem;
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .side-btn:hover { transform: scale(1.12); }
+  .side-btn-call { background: linear-gradient(135deg, #C9A84C, #a87a2a); box-shadow: 0 4px 18px rgba(201,168,76,0.45); }
+  .side-btn-wa { background: linear-gradient(135deg, #25D366, #128C3E); box-shadow: 0 4px 18px rgba(37,211,102,0.45); }
+
+  @media (max-width: 600px) {
+    .pkg-table th, .pkg-table td { padding: 0.75rem 0.8rem; font-size: 0.88rem; }
+    .hero-cta { flex-direction: column; align-items: center; }
+    .btn-call, .btn-whatsapp { width: 100%; max-width: 320px; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="badge">📍 الرياض - نصلك أينما كنت</div>
+  <span class="truck-icon">🚚</span>
+  <h1>شركة الفرسان<br>لنقل العفش</h1>
+  <p class="tagline">عفش بيتك أمانة عندنا وبنوصلها لحد باب بيتك الجديد</p>
+  <div class="hero-cta">
+    <a href="tel:0538681589" class="btn-call">
+      <span class="btn-icon">📞</span> اتصل الآن
+    </a>
+    <a href="https://wa.me/966538681589" target="_blank" class="btn-whatsapp">
+      <span class="btn-icon">💬</span> واتساب
+    </a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<div class="section">
+  <h2 class="section-title">خدماتنا</h2>
+  <div class="section-line"></div>
+  <div class="services-grid">
+    <div class="service-card">
+      <span class="service-icon">🏠</span>
+      <span class="service-text">نقل أثاث منزلي ومكتبي داخل الرياض وبين المدن</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">📦</span>
+      <span class="service-text">تغليف احترافي كراتين + بابلز + استرتش للمحافظة على عفشك</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🔧</span>
+      <span class="service-text">فك وتركيب غرف نوم ومطابخ ومكيفات بفنيين محترفين</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🚛</span>
+      <span class="service-text">دينا شبك بمشمع واقي من الغبار والمطر - عفشك مربوط ومأمن</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">👷</span>
+      <span class="service-text">عمالة مدربة وأمينة - سرعة في الإنجاز واحترام للمواعيد</span>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<div class="section" style="padding-top:0;">
+  <h2 class="section-title">مميزاتنا</h2>
+  <div class="section-line"></div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-diamond"></div>
+      <span class="feature-text">معاينة مجانية وتسعير ثابت بدون مفاجآت</span>
+    </div>
+    <div class="feature-card">
+      <div class="feature-diamond"></div>
+      <span class="feature-text">التزام بالموعد المتفق عليه</span>
+    </div>
+    <div class="feature-card">
+      <div class="feature-diamond"></div>
+      <span class="feature-text">للأدوار العالية بدون مصعد: زيادة 50 ريال للدور فقط</span>
+    </div>
+    <div class="feature-card">
+      <div class="feature-diamond"></div>
+      <span class="feature-text">موجودين 24 ساعة في خدمتك طول الأسبوع</span>
+    </div>
+  </div>
+</div>
+
+<!-- CTA BOTTOM -->
+<section class="cta-section">
+  <h2>للحجز والاستفسار</h2>
+  <span class="cta-phone">0538681589</span>
+  <p class="cta-available">⏰ موجودين 24 ساعة - اتصل وخد السعر وانت في مكانك</p>
+  <div class="cta-buttons">
+    <a href="tel:0538681589" class="btn-call" style="font-size:1.15rem; padding:1rem 2.2rem;">
+      <span class="btn-icon">📞</span> اتصل الآن
+    </a>
+    <a href="https://wa.me/966538681589" target="_blank" class="btn-whatsapp" style="font-size:1.15rem; padding:1rem 2.2rem;">
+      <span class="btn-icon">💬</span> واتساب مباشر
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 شركة الفرسان لنقل العفش - الرياض 🚚 جميع الحقوق محفوظة</p>
+</footer>
+
+<!-- SIDE FLOATING BUTTONS -->
+<div class="side-btns">
+  <a href="https://wa.me/966538681589" target="_blank" class="side-btn side-btn-wa" title="واتساب">💬</a>
+  <a href="tel:0538681589" class="side-btn side-btn-call" title="اتصل الآن">📞</a>
+</div>
+
+</body>
+</html>
